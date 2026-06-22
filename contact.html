@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Kaliana</title>
+<meta name="description" content="Démarrer un projet avec Kaliana. Premier retour structuré sous 48 heures.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tenali+Ramakrishna&family=Inconsolata:wght@400;500;700&family=Arima+Madurai:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- TOP BAR with brand -->
+<div class="top-bar">
+  <a href="index.html" class="brand">Ka<span class="brand__dot">.</span></a>
+</div>
+
+<!-- FIXED BOTTOM NAV -->
+<nav class="fixed-nav">
+  <a href="index.html" class="nav-home" aria-label="Accueil">✳</a>
+  <a href="approche.html">Notre approche</a>
+  <a href="penser.html">Penser</a>
+  <a href="creer.html">Créer</a>
+  <a href="diffuser.html">Diffuser</a>
+  <a href="realisations.html">Réalisations</a>
+  <a href="contact.html" class="is-active">Contact</a>
+</nav>
+
+<!-- CONTACT BODY -->
+<section class="contact-body">
+  <div class="container">
+    <!-- TITRE -->
+    <div class="contact-header reveal">
+      <h1 class="contact-header__title">Parlons de votre projet.</h1>
+      <p class="contact-header__lede">
+        Décrivez-nous votre marque, vos objectifs, l'étape où vous en êtes.
+        Nous répondons sous 48 heures ouvrées.
+      </p>
+    </div>
+
+    <!-- FORMULAIRE (centré) -->
+    <form class="form form--flat form--centered reveal reveal--delay-1" onsubmit="event.preventDefault(); alert('Merci, nous vous répondons sous 48h.');">
+
+      <div class="form__row">
+        <div class="form__field">
+          <label for="name">Nom et prénom</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div class="form__field">
+          <label for="company">Entreprise</label>
+          <input type="text" id="company" name="company">
+        </div>
+      </div>
+
+      <div class="form__row">
+        <div class="form__field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form__field">
+          <label for="phone">Téléphone</label>
+          <input type="tel" id="phone" name="phone">
+        </div>
+      </div>
+
+      <div class="form__field">
+        <label for="type">Type de mission</label>
+        <select id="type" name="type" required>
+          <option value="">Sélectionner...</option>
+          <option>Stratégie de marque</option>
+          <option>Contenu et copywriting</option>
+          <option>Direction créative</option>
+          <option>Web et digital</option>
+          <option>Community management</option>
+          <option>Paid media</option>
+          <option>Mission complète (plusieurs services)</option>
+          <option>Je ne sais pas encore</option>
+        </select>
+      </div>
+
+      <div class="form__row">
+        <div class="form__field">
+          <label for="budget">Budget indicatif</label>
+          <select id="budget" name="budget">
+            <option value="">Sélectionner...</option>
+            <option>Moins de 2 000 000 Ar</option>
+            <option>2 000 000 – 7 000 000 Ar</option>
+            <option>7 000 000 – 20 000 000 Ar</option>
+            <option>Plus de 20 000 000 Ar</option>
+            <option>À discuter</option>
+          </select>
+        </div>
+        <div class="form__field">
+          <label for="timing">Délai souhaité</label>
+          <select id="timing" name="timing">
+            <option value="">Sélectionner...</option>
+            <option>Urgent (sous 1 mois)</option>
+            <option>Court terme (1 à 3 mois)</option>
+            <option>Moyen terme (3 à 6 mois)</option>
+            <option>Pas de contrainte</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form__field">
+        <label for="message">Décrivez votre projet</label>
+        <textarea id="message" name="message" placeholder="Contexte, objectifs, contraintes, ce qui ne marche pas aujourd'hui..." required></textarea>
+      </div>
+
+      <button type="submit" class="form__submit">Envoyer la demande</button>
+    </form>
+
+    <!-- STUDIO (image + infos) -->
+    <div class="contact-studio reveal reveal--delay-2">
+      <div class="contact-studio__visual">Image</div>
+      <div class="contact-studio__details">
+        <p class="contact-studio__label">Adresse</p>
+        <h2 class="contact-studio__name">Studio</h2>
+        <p class="contact-studio__text">
+          Basée à Antananarivo, active à l'international.
+          Nous accompagnons les marques qui croient que la communication
+          est un investissement, pas une dépense.
+        </p>
+        <p class="contact-studio__address">
+          Antananarivo, Madagascar<br>
+          Paris, France
+        </p>
+        <p class="contact-studio__phone">
+          Tél : <a href="tel:+261348881098">+261 34 888 10 98</a><br>
+          Email : <a href="mailto:hello@kaliana.studio">hello@kaliana.studio</a>
+        </p>
+        <p class="contact-studio__connect-label">Retrouvez-nous</p>
+        <div class="contact-studio__socials">
+          <a href="#" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S.02 4.88.02 3.5 1.13 1 2.5 1s2.48 1.12 2.48 2.5zM.34 8.5h4.3V24H.34V8.5zM8.64 8.5h4.12v2.12h.06c.57-1.08 1.97-2.22 4.06-2.22 4.34 0 5.14 2.86 5.14 6.57V24h-4.3v-8.04c0-1.92-.03-4.38-2.67-4.38-2.67 0-3.08 2.09-3.08 4.24V24H8.64V8.5z"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.07C24 5.41 18.63 0 12 0S0 5.41 0 12.07c0 6.02 4.39 11.01 10.13 11.93v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.69.24 2.69.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.49h-2.8v8.44C19.61 23.08 24 18.09 24 12.07z"/></svg></a>
+          <a href="#" aria-label="Pinterest"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.08 3.15 9.42 7.6 11.18-.1-.95-.2-2.41.04-3.44.22-.94 1.4-5.94 1.4-5.94s-.36-.71-.36-1.77c0-1.66.96-2.9 2.16-2.9 1.02 0 1.51.77 1.51 1.69 0 1.03-.65 2.56-1 3.98-.28 1.2.6 2.17 1.78 2.17 2.14 0 3.78-2.25 3.78-5.5 0-2.88-2.07-4.89-5.02-4.89-3.42 0-5.43 2.57-5.43 5.22 0 1.03.4 2.14.9 2.74.1.12.11.22.08.34-.09.38-.3 1.2-.34 1.37-.06.23-.18.28-.42.17-1.56-.73-2.54-3.01-2.54-4.85 0-3.94 2.87-7.56 8.27-7.56 4.34 0 7.71 3.09 7.71 7.23 0 4.31-2.72 7.79-6.5 7.79-1.27 0-2.46-.66-2.87-1.44l-.78 2.98c-.28 1.09-1.05 2.46-1.56 3.29C9.56 23.81 10.76 24 12 24c6.63 0 12-5.37 12-12S18.63 0 12 0z"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <div class="footer__lead">
+        <p class="footer__tagline">Nous pouvons vous aider a mieux faire passer vos messages.</p>
+        <a href="contact.html" class="footer__cta">Parlons-en !</a>
+      </div>
+      <div class="footer__col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="approche.html">Notre approche</a></li>
+          <li><a href="penser.html">Penser</a></li>
+          <li><a href="creer.html">Créer</a></li>
+          <li><a href="diffuser.html">Diffuser</a></li>
+          <li><a href="realisations.html">Réalisations</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Suivez-nous</h4>
+        <div class="footer__socials">
+          <a href="#" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S.02 4.88.02 3.5 1.13 1 2.5 1s2.48 1.12 2.48 2.5zM.34 8.5h4.3V24H.34V8.5zM8.64 8.5h4.12v2.12h.06c.57-1.08 1.97-2.22 4.06-2.22 4.34 0 5.14 2.86 5.14 6.57V24h-4.3v-8.04c0-1.92-.03-4.38-2.67-4.38-2.67 0-3.08 2.09-3.08 4.24V24H8.64V8.5z"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.07C24 5.41 18.63 0 12 0S0 5.41 0 12.07c0 6.02 4.39 11.01 10.13 11.93v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.69.24 2.69.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.49h-2.8v8.44C19.61 23.08 24 18.09 24 12.07z"/></svg></a>
+          <a href="#" aria-label="Pinterest"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.08 3.15 9.42 7.6 11.18-.1-.95-.2-2.41.04-3.44.22-.94 1.4-5.94 1.4-5.94s-.36-.71-.36-1.77c0-1.66.96-2.9 2.16-2.9 1.02 0 1.51.77 1.51 1.69 0 1.03-.65 2.56-1 3.98-.28 1.2.6 2.17 1.78 2.17 2.14 0 3.78-2.25 3.78-5.5 0-2.88-2.07-4.89-5.02-4.89-3.42 0-5.43 2.57-5.43 5.22 0 1.03.4 2.14.9 2.74.1.12.11.22.08.34-.09.38-.3 1.2-.34 1.37-.06.23-.18.28-.42.17-1.56-.73-2.54-3.01-2.54-4.85 0-3.94 2.87-7.56 8.27-7.56 4.34 0 7.71 3.09 7.71 7.23 0 4.31-2.72 7.79-6.5 7.79-1.27 0-2.46-.66-2.87-1.44l-.78 2.98c-.28 1.09-1.05 2.46-1.56 3.29C9.56 23.81 10.76 24 12 24c6.63 0 12-5.37 12-12S18.63 0 12 0z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 Kaliana. Tous droits réservés.</span>
+      <span>Antananarivo · Paris</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
